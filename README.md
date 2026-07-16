@@ -1,248 +1,466 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,100:6D28D9&height=220&section=header&text=Huraira%20Ejaz&fontSize=52&fontColor=F8FAFC&animation=twinkling&fontAlignY=38&desc=Software%20Engineer%20%7C%20Data%20Science%20Enthusiast&descAlignY=58&descSize=20" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F172A,50:6D28D9,100:10B981&text=Huraira%20Ejaz&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20•%20AI%20Engineer%20•%20Backend%20Developer&descAlignY=58&descSize=20&animation=fadeIn"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=500&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=600&lines=Building+AI-driven+systems+with+RAG;FastAPI+%2B+Next.js+%2B+PostgreSQL;QueryMate+%7C+Jarvis+%7C+Data+Science+Projects;Fresh+Software+Engineering+Graduate+2026" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=750&lines=Building+AI-powered+Applications;FastAPI+%7C+Next.js+%7C+PostgreSQL;Retrieval-Augmented+Generation+(RAG);Machine+Learning+%7C+Data+Science;Always+Learning+Something+New" />
 </a>
 
-<br><br>
+<br>
 
-<img src="https://komarev.com/ghpvc/?username=hurairaejaz&color=6D28D9&style=for-the-badge&label=PROFILE+VIEWS" />
-<img src="https://img.shields.io/github/followers/hurairaejaz?label=FOLLOWERS&style=for-the-badge&color=10B981" />
+<a href="https://github.com/hurairaejaz">
+<img src="https://img.shields.io/github/followers/hurairaejaz?style=for-the-badge&logo=github&label=Followers&color=6D28D9"/>
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=hurairaejaz&style=for-the-badge&color=10B981&label=Profile+Views"/>
+
+<img src="https://img.shields.io/badge/Open%20To-AI%20Opportunities-6D28D9?style=for-the-badge"/>
 
 </div>
 
-<br>
+---
 
-## 🧾 Who I Am
+# 👋 About Me
 
-```ts
-const huraira = {
-  title: "Software Engineer | Data Science Enthusiast",
-  stack: {
-    languages: ["Python", "SQL"],
-    frontend: ["HTML", "CSS", "Next.js"],
-    backend: ["FastAPI"],
-    dataScience: ["pandas", "NumPy", "scikit-learn", "matplotlib", "seaborn"],
-    databases: ["PostgreSQL", "MySQL"],
-    tools: ["Git", "GitHub", "VS Code", "Android Studio"],
-  },
-  launchedProjects: [
-    "QueryMate – AI-Based Academic Query Management System",
-    "Jarvis – AI Voice Assistant using Python",
-    "KC Housing Market Analysis and Visualization",
-    "Applied Data Science Capstone",
-    "ASC Timetable – Academic Web App",
-  ],
-  certifications: [
-    "IBM Data Science Professional Certificate (IBM, 2025)",
-    "Soft & Communication Skills (DigiSkills.pk, 2024)",
-    "Web Development Training (NAVTTC, 2023)",
-  ],
-  status: "BS Software Engineering, University of Gujrat (2022–2026) — CGPA 3.77/4.00",
-  openTo: ["Remote AI/Software Internships", "RAG & Data Science Collaborations"],
-};
-```
+I'm **Huraira Ejaz**, a Software Engineering graduate passionate about designing intelligent software systems that solve real-world problems.
 
-<br>
+My interests are centered around:
 
-## 🚀 Featured Projects
+- 🤖 Artificial Intelligence
+- 🧠 Retrieval-Augmented Generation (RAG)
+- ⚡ FastAPI Backend Development
+- 📊 Data Science & Machine Learning
+- 🗄️ Database Design
+- ☁️ Scalable Software Architecture
 
-### 🎓 QueryMate — AI-Based Academic Query Management System
+Currently I'm focusing on building production-ready AI applications instead of only academic projects.
 
-<table>
-<tr>
-<td width="35%">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hurairaejaz&repo=QueryMate-AI-Student-Query-Solving-System&theme=nord&border_color=6D28D9&title_color=10B981&icon_color=10B981&text_color=F8FAFC&bg_color=0F172A" />
-</td>
-<td width="65%">
+---
 
-Final Year Project. Automates student query resolution through a knowledge base and RAG-based AI, with escalation support for complex cases.
+# 🎓 Education
+
+🎓 **Bachelor of Science in Software Engineering**
+
+**University of Gujrat**
+
+2022 — 2026
+
+**CGPA:** **3.77 / 4.00**
+
+---
+
+# 💼 Professional Experience
+
+## 🚀 Data Science Intern
+
+### 10Pearls — Shine Internship Program (Cohort 9)
+
+**July 2026 — September 2026**
+
+Pakistan • Fully Remote
+
+- Selected for the prestigious **10Pearls Shine Internship Program**
+- 8-week Data Science learning path
+- Python
+- Machine Learning
+- Data Analytics
+- Industry-level mentoring
+
+---
+
+## 🌍 Remote IT & AI Intern
+
+### Business Coral GmbH (Germany)
+
+**February 2026 — May 2026**
+
+Remote
+
+- International AI Internship (i-WIL 2026)
+- Worked with multicultural remote teams
+- Completed structured AI and IT learning activities
+- Built practical software engineering experience
+
+---
+
+# 🏆 Achievements
+
+🥇 IBM Data Science Professional Certificate
+
+🌍 International AI Internship
+
+🚀 10Pearls Shine Internship
+
+🎓 CGPA **3.77 / 4.00**
+
+👨‍💼 Class Representative
+
+🤝 Joint Secretary — Software Engineering Society
+
+---
+
+## 🚀 Current Focus
+
+- 🤖 Learning **Agentic AI** and **Large Language Models (LLMs)**
+- 🧠 Building **Retrieval-Augmented Generation (RAG)** applications
+- ⚡ Developing scalable backends with **FastAPI**
+- 🗄️ Exploring **Vector Databases** and **LangChain**
+- 🐳 Learning **Docker** and deployment workflows
+- 📐 Improving **System Design** and software architecture
+
+
+### 🎯 Open To
+
+- AI Engineer Roles
+- Backend Development
+- Machine Learning Projects
+- Remote Opportunities
+
+# 💻 Tech Stack
+
+## 🚀 Languages
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,dart,java,cpp,mysql"/>
+
+</p>
+
+---
+
+## 🎨 Frontend
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react,nextjs"/>
+
+</p>
+
+---
+
+## ⚙️ Backend
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express"/>
+
+</p>
+
+---
+
+## 🗄️ Databases
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
+
+</p>
+
+---
+
+## 🤖 AI & Data Science
+
+<p>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
+
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/FastAPI_AI-10B981?style=for-the-badge"/>
+
+</p>
+
+---
+
+## 🛠️ Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,figma"/>
+
+</p>
+# 🚀 Featured Projects
+
+---
+
+## 🎓 QueryMate — AI-Based Academic Query Management System
+
+<p align="center">
+
+<a href="https://github.com/hurairaejaz/QueryMate-AI-Student-Query-Solving-System">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hurairaejaz&repo=QueryMate-AI-Student-Query-Solving-System&theme=nord&hide_border=true&bg_color=0F172A&title_color=10B981&text_color=F8FAFC&icon_color=6D28D9"/>
+</a>
+
+</p>
+
+### 📖 Overview
+
+**QueryMate** is my Final Year Project that uses **Retrieval-Augmented Generation (RAG)** to automate academic query resolution for university students.
+
+Students receive instant AI-generated answers while complex cases are automatically escalated to department staff through an admin portal.
+
+---
+
+### ✨ Features
+
+- 🤖 AI Chatbot
+- 📚 Knowledge Base
+- 🔎 Retrieval-Augmented Generation (RAG)
+- 👨‍🎓 Student Mobile Application
+- 💻 Admin Dashboard
+- 📱 WhatsApp Integration
+- 🔐 Authentication
+- 📈 Query Analytics
+
+---
+
+### ⚙️ Tech Stack
 
 | Layer | Technology |
-|---|---|
+|--------|------------|
 | Frontend | Next.js |
 | Backend | FastAPI |
 | Database | PostgreSQL |
-| AI | Retrieval-Augmented Generation (RAG) |
+| AI | RAG |
+| Authentication | JWT |
+| Deployment | Docker Ready |
 
-**[💻 Code](https://github.com/hurairaejaz/QueryMate-AI-Student-Query-Solving-System)**
+<p>
 
-</td>
-</tr>
-</table>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi"/>
 
-### 🤖 Jarvis — AI Voice Assistant using Python
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs"/>
 
-<table>
-<tr>
-<td width="35%">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hurairaejaz&repo=Jarvis-an-AI-Voice-Assistant-using-Python&theme=nord&border_color=6D28D9&title_color=10B981&icon_color=10B981&text_color=F8FAFC&bg_color=0F172A" />
-</td>
-<td width="65%">
+<img src="https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql"/>
 
-A voice assistant automating desktop tasks — opening apps, retrieving information, and running system commands via voice.
+<img src="https://img.shields.io/badge/RAG-AI-6D28D9?style=for-the-badge"/>
 
-| Layer | Technology |
-|---|---|
-| Language | Python |
-| Voice Recognition | speech_recognition |
-| Speech Synthesis | pyttsx3 |
+</p>
 
-**[💻 Code](https://github.com/hurairaejaz/Jarvis-an-AI-Voice-Assistant-using-Python)**
+➡️ **Repository**
 
-</td>
-</tr>
-</table>
+https://github.com/hurairaejaz/QueryMate-AI-Student-Query-Solving-System
 
-### 🏠 KC Housing Market Analysis and Visualization
+---
 
-<table>
-<tr>
-<td width="35%">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hurairaejaz&repo=KC-House-data-Analysis-using-python-Data-Analytics-project&theme=nord&border_color=6D28D9&title_color=10B981&icon_color=10B981&text_color=F8FAFC&bg_color=0F172A" />
-</td>
-<td width="65%">
+# 🤖 Jarvis — AI Voice Assistant
 
-Analyzed housing data to uncover price-influencing factors through preprocessing, correlation analysis, and visualization.
+<p align="center">
 
-| Layer | Technology |
-|---|---|
-| Language | Python |
-| Data Handling | pandas |
-| Visualization | matplotlib, seaborn |
+<a href="https://github.com/hurairaejaz/Jarvis-an-AI-Voice-Assistant-using-Python">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hurairaejaz&repo=Jarvis-an-AI-Voice-Assistant-using-Python&theme=nord&hide_border=true&bg_color=0F172A&title_color=10B981&text_color=F8FAFC&icon_color=6D28D9"/>
+</a>
 
-**[💻 Code](https://github.com/hurairaejaz/KC-House-data-Analysis-using-python-Data-Analytics-project)**
+</p>
 
-</td>
-</tr>
-</table>
+### 📖 Overview
 
-### 📊 Applied Data Science Capstone
+Jarvis is a Python-based desktop voice assistant capable of automating daily computer tasks through natural voice commands.
 
-<table>
-<tr>
-<td width="35%">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hurairaejaz&repo=applied-data-science-capstone-&theme=nord&border_color=6D28D9&title_color=10B981&icon_color=10B981&text_color=F8FAFC&bg_color=0F172A" />
-</td>
-<td width="65%">
+### ✨ Features
 
-Capstone project applying the end-to-end data science workflow — data collection, wrangling, EDA, visualization, and modeling — to a real-world dataset.
+- 🎤 Speech Recognition
+- 🔊 Text-to-Speech
+- 🌐 Web Search
+- 📂 Open Applications
+- 🖥️ Execute System Commands
 
-| Layer | Technology |
-|---|---|
-| Language | Python |
-| ML | scikit-learn |
-| Data Handling | pandas, NumPy |
+### ⚙️ Technologies
 
-**[💻 Code](https://github.com/hurairaejaz/applied-data-science-capstone-)**
+Python • SpeechRecognition • pyttsx3
 
-</td>
-</tr>
-</table>
+<p>
 
-### 🗓️ ASC Timetable
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python"/>
 
-<table>
-<tr>
-<td width="35%">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=hurairaejaz&repo=aSc-Time-Table-FrontEnd&theme=nord&border_color=6D28D9&title_color=10B981&icon_color=10B981&text_color=F8FAFC&bg_color=0F172A" />
-</td>
-<td width="65%">
+<img src="https://img.shields.io/badge/SpeechRecognition-10B981?style=for-the-badge"/>
 
-A class timetable web application built for academic admin use at University of Gujrat.
+<img src="https://img.shields.io/badge/pyttsx3-6D28D9?style=for-the-badge"/>
 
-| Layer | Technology |
-|---|---|
-| Structure | HTML |
-| Styling | CSS |
-| Interactivity | JavaScript |
+</p>
 
-**[💻 Code](https://github.com/hurairaejaz/aSc-Time-Table-FrontEnd)**
+➡️ Repository
 
-</td>
-</tr>
-</table>
+https://github.com/hurairaejaz/Jarvis-an-AI-Voice-Assistant-using-Python
 
-<br>
+---
 
-## 🛠️ Tech Stack
+# 📊 KC Housing Market Analysis
 
-**Languages**
+<p align="center">
 
-<img src="https://skillicons.dev/icons?i=python" />
+<a href="https://github.com/hurairaejaz/KC-House-data-Analysis-using-python-Data-Analytics-project">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hurairaejaz&repo=KC-House-data-Analysis-using-python-Data-Analytics-project&theme=nord&hide_border=true&bg_color=0F172A&title_color=10B981&text_color=F8FAFC&icon_color=6D28D9"/>
+</a>
 
-**Frontend**
+</p>
 
-<img src="https://skillicons.dev/icons?i=html,css,nextjs" />
+### 📖 Overview
 
-**Backend**
+Performed exploratory data analysis on the KC Housing dataset to identify price-driving factors using statistical techniques and visualization.
 
-<img src="https://skillicons.dev/icons?i=fastapi" />
+### Skills Demonstrated
 
-**Databases**
+- Data Cleaning
+- Exploratory Data Analysis
+- Correlation Analysis
+- Visualization
+- Business Insights
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql" />
+### Libraries
 
-**Dev Tools**
+Python • Pandas • NumPy • Matplotlib • Seaborn
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio" />
+---
 
-> Also working with: `pandas`, `NumPy`, `scikit-learn`, `matplotlib`, `seaborn` — not yet available as skillicons.dev icons.
+# 🚀 IBM Applied Data Science Capstone
 
-<br>
+<p align="center">
 
-## 📈 GitHub Stats
+<a href="https://github.com/hurairaejaz/applied-data-science-capstone-">
+<img width="100%" src="https://github-readme-stats.vercel.app/api/pin/?username=hurairaejaz&repo=applied-data-science-capstone-&theme=nord&hide_border=true&bg_color=0F172A&title_color=10B981&text_color=F8FAFC&icon_color=6D28D9"/>
+</a>
+
+</p>
+
+### 📖 Overview
+
+End-to-end Data Science project completed as part of the IBM Data Science Professional Certificate.
+
+### Covered Topics
+
+- Data Collection
+- Data Wrangling
+- Exploratory Data Analysis
+- Machine Learning
+- Visualization
+- Model Evaluation
+
+---
+
+# ⭐ Other Projects
+
+| Project | Description |
+|---------|-------------|
+| ASC Timetable | Academic timetable management web application |
+| Personal Portfolio | Responsive developer portfolio |
+| Academic Mini Projects | Python, SQL and Web Development projects |
+
+---
+
+# 📂 Project Repository Collection
+
+| Category | Repository |
+|-----------|------------|
+| 🤖 AI | QueryMate |
+| 🧠 Machine Learning | IBM Capstone |
+| 📊 Data Analytics | KC Housing |
+| 🎤 Automation | Jarvis |
+| 🌐 Web Development | ASC Timetable |
+ 
+# 📈 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=hurairaejaz&show_icons=true&hide_title=true&theme=nord&border_color=6D28D9&title_color=10B981&icon_color=10B981&text_color=F8FAFC&bg_color=0F172A" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hurairaejaz&layout=compact&theme=nord&border_color=6D28D9&title_color=10B981&text_color=F8FAFC&bg_color=0F172A" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=hurairaejaz&show_icons=true&theme=nord&hide_border=true&bg_color=0F172A&title_color=10B981&icon_color=6D28D9&text_color=F8FAFC"/>
 
-<br>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hurairaejaz&layout=compact&theme=nord&hide_border=true&bg_color=0F172A&title_color=10B981&text_color=F8FAFC"/>
 
-<img src="https://streak-stats.demolab.com/?user=hurairaejaz&theme=nord&border=6D28D9&ring=6D28D9&fire=10B981&currStreakLabel=F8FAFC&background=0F172A" />
+<br><br>
 
-<br>
+<img width="70%" src="https://streak-stats.demolab.com?user=hurairaejaz&theme=nord&hide_border=true&background=0F172A&ring=6D28D9&fire=10B981&currStreakLabel=F8FAFC"/>
 
-<img src="https://github-profile-trophy.vercel.app/?username=hurairaejaz&theme=nord&no-frame=true&no-bg=true&margin-w=8&margin-h=8" />
+<br><br>
 
-<br>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hurairaejaz&theme=nord&hide_border=true&bg_color=0F172A&color=10B981&line=6D28D9&point=F8FAFC" />
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=hurairaejaz&theme=nord&bg_color=0F172A&hide_border=true&color=10B981&line=6D28D9&point=F8FAFC"/>
 
 </div>
 
-<br>
+---
 
-## 🤝 Connect
+# 🏅 Certifications
+
+- 🎓 **IBM Data Science Professional Certificate** — IBM (2025)
+- 💬 **Soft & Communication Skills** — DigiSkills.pk (2024)
+
+---
+
+# 🌱 Currently Learning
+
+- 🤖 Agentic AI
+- 🧠 Advanced Retrieval-Augmented Generation (RAG)
+- ⚡ FastAPI Best Practices
+- 📦 Docker & Containerization
+- ☁️ Cloud Deployment
+- 🏗️ System Design
+
+---
+
+# 🎯 2026 Goals
+
+- ✅ Build production-ready AI applications
+- ✅ Contribute to open-source projects
+- ✅ Deepen expertise in LLMs and RAG systems
+- ✅ Publish technical articles
+- ✅ Secure an AI Engineer / Backend Engineer role
+- ✅ Continue learning every day
+
+---
+
+# 🤝 Let's Connect
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/huraira-ejaz">
-  <img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=F8FAFC" />
+<img src="https://img.shields.io/badge/LinkedIn-6D28D9?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
+
 <a href="https://github.com/hurairaejaz">
-  <img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=F8FAFC" />
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="https://x.com/huraira__ejaz">
-  <img src="https://img.shields.io/badge/X-0F172A?style=for-the-badge&logo=x&logoColor=F8FAFC" />
-</a>
-<a href="https://instagram.com/huraira_ejaz">
-  <img src="https://img.shields.io/badge/Instagram-6D28D9?style=for-the-badge&logo=instagram&logoColor=F8FAFC" />
-</a>
-<a href="https://facebook.com/share/1EhHcMUZ8h">
-  <img src="https://img.shields.io/badge/Facebook-0F172A?style=for-the-badge&logo=facebook&logoColor=F8FAFC" />
-</a>
+
 <a href="mailto:hurairaejaz62@gmail.com">
-  <img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=0F172A" />
+<img src="https://img.shields.io/badge/Email-10B981?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+<a href="https://x.com/huraira__ejaz">
+<img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"/>
+</a>
+
+<a href="https://instagram.com/huraira_ejaz">
+<img src="https://img.shields.io/badge/Instagram-6D28D9?style=for-the-badge&logo=instagram&logoColor=white"/>
 </a>
 
 </div>
 
-<br>
+---
+
+# 💡 Quote
 
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:0F172A&height=100&section=footer" />
+
+> **"Building software that solves real-world problems through AI, clean architecture, and continuous learning."**
+
 </div>
+
+---
+
+<div align="center">
+
+### ⭐ Thanks for visiting my profile!
+
+If you like my work, consider following me or exploring my repositories.
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:6D28D9,100:0F172A&section=footer"/>
+
+</div>
+
+
