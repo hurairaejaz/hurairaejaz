@@ -1,6 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F172A,50:6D28D9,100:10B981&text=Huraira%20Ejaz&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20•%20AI%20Engineer%20•%20Backend%20Developer&descAlignY=58&descSize=20&animation=fadeIn"/>
+<!-- <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F172A,50:6D28D9,100:10B981&text=Huraira%20Ejaz&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20•%20AI%20Engineer%20•%20Backend%20Developer&descAlignY=58&descSize=20&animation=fadeIn"/> -->
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=250&color=0:0F172A,50:6D28D9,100:10B981&text=Huraira%20Ejaz&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Software%20Engineer%20%E2%80%A2%20AI%20Engineering%20Enthusiast&descAlignY=58&descSize=20&animation=fadeIn"/>
 
 <a href="https://git.io/typing-svg">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=10B981&center=true&vCenter=true&width=750&lines=Building+AI-powered+Applications;FastAPI+%7C+Next.js+%7C+PostgreSQL;Retrieval-Augmented+Generation+(RAG);Machine+Learning+%7C+Data+Science;Always+Learning+Something+New" />
@@ -37,18 +39,6 @@ Currently I'm focusing on building production-ready AI applications instead of o
 
 ---
 
-# 🎓 Education
-
-🎓 **Bachelor of Science in Software Engineering**
-
-**University of Gujrat**
-
-2022 — 2026
-
-**CGPA:** **3.77 / 4.00**
-
----
-
 # 💼 Professional Experience
 
 ## 🚀 Data Science Intern
@@ -82,7 +72,17 @@ Remote
 - Built practical software engineering experience
 
 ---
+# 🎓 Education
 
+🎓 **Bachelor of Science in Software Engineering**
+
+**University of Gujrat**
+
+2022 — 2026
+
+**CGPA:** **3.77 / 4.00**
+
+---
 # 🏆 Achievements
 
 🥇 IBM Data Science Professional Certificate
@@ -98,7 +98,13 @@ Remote
 🤝 Joint Secretary — Software Engineering Society
 
 ---
+---
+# 🏅 Certifications
 
+- 🎓 **IBM Data Science Professional Certificate** — IBM (2025)
+- 💬 **Soft & Communication Skills** — DigiSkills.pk (2024)
+
+---
 ## 🚀 Current Focus
 
 - 🤖 Learning **Agentic AI** and **Large Language Models (LLMs)**
@@ -116,77 +122,7 @@ Remote
 - Machine Learning Projects
 - Remote Opportunities
 
-# 💻 Tech Stack
 
-## 🚀 Languages
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=python,js,ts,dart,java,cpp,mysql"/>
-
-</p>
-
----
-
-## 🎨 Frontend
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react,nextjs"/>
-
-</p>
-
----
-
-## ⚙️ Backend
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express"/>
-
-</p>
-
----
-
-## 🗄️ Databases
-
-<p align="left">
-
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
-
-</p>
-
----
-
-## 🤖 AI & Data Science
-
-<p>
-
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
-
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
-
-<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
-
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge"/>
-
-<img src="https://img.shields.io/badge/FastAPI_AI-10B981?style=for-the-badge"/>
-
-</p>
-
----
-
-## 🛠️ Tools
-
-<p>
-
-<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,figma"/>
-
-</p>
 # 🚀 Featured Projects
 
 ---
@@ -385,13 +321,75 @@ End-to-end Data Science project completed as part of the IBM Data Science Profes
 </div>
 
 ---
+# 💻 Tech Stack
 
-# 🏅 Certifications
+## 🚀 Languages
 
-- 🎓 **IBM Data Science Professional Certificate** — IBM (2025)
-- 💬 **Soft & Communication Skills** — DigiSkills.pk (2024)
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=python,js,ts,dart,java,cpp,mysql"/>
+
+</p>
 
 ---
+
+## 🎨 Frontend
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,react,nextjs"/>
+
+</p>
+
+---
+
+## ⚙️ Backend
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=fastapi,nodejs,express"/>
+
+</p>
+
+---
+
+## 🗄️ Databases
+
+<p align="left">
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb"/>
+
+</p>
+
+---
+
+## 🤖 AI & Data Science
+
+<p>
+
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas"/>
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy"/>
+
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn"/>
+
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/RAG-6D28D9?style=for-the-badge"/>
+
+<img src="https://img.shields.io/badge/FastAPI_AI-10B981?style=for-the-badge"/>
+
+</p>
+
+## 🛠️ Tools
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman,figma"/>
+
+</p>
 
 # 🌱 Currently Learning
 
