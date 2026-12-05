@@ -24,22 +24,33 @@
 
 # 👋 About Me
 
-I'm **Huraira Ejaz**, a Software Engineering graduate passionate about designing intelligent software systems that solve real-world problems.
+I'm Huraira Ejaz, a Software Engineering graduate focused on
+Applied AI, Machine Learning, Generative AI, and Full-Stack
+Development.
 
-My interests are centered around:
-
-- 🤖 Artificial Intelligence
+I enjoy building practical software systems that connect AI capabilities
+with real-world workflows from RAG-powered applications to
+predictive machine learning pipelines.
+- 🤖 Applied AI, Generative AI & LLM applications
 - 🧠 Retrieval-Augmented Generation (RAG)
-- ⚡ FastAPI Backend Development
-- 📊 Data Science & Machine Learning
-- 🗄️ Database Design
-- ☁️ Scalable Software Architecture
-
-Currently I'm focusing on building production-ready AI applications instead of only academic projects.
+- 📊 Machine Learning, Data Science & predictive modeling
+- ⚡ Python, FastAPI & REST API development
+- 🗄️ PostgreSQL, SQL & data management
+- ☁️ AI deployment, automation & scalable systems
+- 🔍 Explainable AI and model monitoring
 
 ---
 
 # 💼 Professional Experience
+
+## 🤖 AI Intern — Adan Inventions (Pvt.) Ltd.
+
+**November 2026 — Present**
+
+- Working on AI-related tasks and practical application development.
+- Exploring AI technologies and contributing to intelligent software solutions.
+
+---
 
 ## 🚀 Data Science Intern
 
